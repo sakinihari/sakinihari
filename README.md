@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**sakinihari/sakinihari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there! 👋 I'm Sakini G
 
-Here are some ideas to get you started:
+### Python & Django Developer | BCA Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in Python development and web application development. I enjoy learning new technologies and building practical projects.
+
+I'm currently looking for internship opportunities where I can improve my development skills and gain practical experience.
+
+## 💻 Technical Skills
+
+- Python
+- Django
+- HTML
+- CSS
+- JavaScript
+- SQLite
+- Git
+- GitHub
+
+## 🚀 My Projects
+
+### 1. Django Food Delivery Website
+
+- Developed a food delivery web application using Django.
+- Includes product search, filtering and cart functionality.
+- Database: SQLite
+- [View Project on GitHub](https://github.com/sakinihari/restaurant-site)
+
+### 2. Python Tkinter Calculator
+
+- Developed a desktop calculator using Python Tkinter.
+- Supports addition, subtraction, multiplication and division.
+- Features a simple graphical user interface.
+
