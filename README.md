@@ -20,7 +20,7 @@ I'm currently looking for internship opportunities where I can improve my develo
 
 ## 🚀 My Projects
 
-### 1. Django Food Delivery Website
+### 1. Django Food Delivery Application 
 
 - Developed a food delivery web application using Django.
 - Includes product search, filtering and cart functionality.
