@@ -27,9 +27,13 @@ I'm currently looking for internship opportunities where I can improve my develo
 - Database: SQLite
 - [View Project on GitHub](https://github.com/sakinihari/restaurant-site)
 
+![Django Food Delivery Website](short%201.jpg)
+
 ### 2. Python Tkinter Calculator
 
 - Developed a desktop calculator using Python Tkinter.
 - Supports addition, subtraction, multiplication and division.
 - Features a simple graphical user interface.
+
+![Python Tkinter Calculator](calculator2.JPG)
 
